@@ -1,0 +1,75 @@
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(to right,rgb(12, 27, 125), #4facfe, #00f2fe,rgb(12, 27, 125));
+margin: 0;
+padding: 0;
+}
+
+/* Main container */
+.container {
+width: 40%;
+margin: 80px auto;
+text-align: center;
+background: #b7b4b4;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(13, 11, 11, 0.2);
+}
+
+/* Heading */
+h1 {
+color: #333;
+margin-bottom: 10px;
+}
+
+/* Paragraph */
+p {
+color: #555;
+}
+
+/* Textarea input */
+textarea {
+width: 90%;
+height: 120px;
+padding: 12px;
+margin-top: 15px;
+border-radius: 8px;
+border: 1px solid #ccc;
+resize: none;
+font-size: 14px;
+}
+
+/* Button styling */
+button {
+margin-top: 15px;
+padding: 12px 20px;
+border: none;
+background-color: #4facfe;
+color: white;
+font-size: 16px;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+background-color: #007bff;
+}
+
+/* Output section */
+.output {
+margin-top: 20px;
+}
+
+/* Result text */
+#result {
+color: #222;
+font-weight: bold;
+}
+
+/* Confidence text */
+#confidence {
+color: #666;
+font-size: 14px;
+}

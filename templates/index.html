@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Detection App</title>
+
+
+<!-- ✅ Correct way to link CSS in Flask -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+<body>
+
+<div class="container">
+    <h1>📩 Spam Detection System</h1>
+    <p>Enter a message to check whether it is Spam or Ham</p>
+
+
+<textarea id="message" placeholder="Type your message here..."></textarea>
+
+<button onclick="predictMessage()">Check Message</button>
+
+<div class="output">
+    <h2 id="result"></h2>
+    <p id="confidence"></p>
+</div>
+
+
+</div>
+
+<!-- ✅ Correct way to link JS in Flask -->
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
